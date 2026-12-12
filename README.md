@@ -26,10 +26,11 @@
 
 🔌 Recentemente, comecei a explorar **hardware e IoT com ESP32**. Adquiri minha primeira placa e já realizei algumas interações com o módulo.
 
-- 💼 **Experiência:** mais de 5 anos em desenvolvimento de software.
-- 🧩 **Especialidades:** Full Stack, Front-end, Back-end, Low-Code, automação, IA aplicada e DevOps.
+- 💼 **Cargo atual:** Desenvolvedor de Software Pleno na [Certsys](https://www.certsys.com.br/).
+- 💻 **Experiência:** mais de 5 anos em desenvolvimento de software — React, Next.js, TypeScript, Node.js, OutSystems, Inteligência Artificial, Automação e DevOps.
+- 📚 **Atualmente estudando:** automações com n8n, agentes de IA e IoT com ESP32.
+- ⚙️ **Tecnologias favoritas:** TypeScript, React, Next.js, Node.js, tRPC, Express, Python, Redis, Selenium, n8n e OutSystems.
 - 🎓 **Formação continuada:** pós-graduações em Inteligência Artificial e IA Aplicada a Negócios (em andamento).
-- 🌐 **Portfólio:** [yusufhafi.dev](https://yusufhafi.dev)
 - 📫 **Contato:** [yusufmilladev@gmail.com](mailto:yusufmilladev@gmail.com)
 
 ---
@@ -44,7 +45,7 @@
 
 **JavaScript & TypeScript**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular" alt="JavaScript, TypeScript, React, Next.js e Angular" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs" alt="JavaScript, TypeScript, React e Next.js" />
 
 </td>
 <td width="33%" valign="top">
@@ -116,7 +117,7 @@
 
 **NoSQL, Cache & BaaS**
 
-<img src="https://skillicons.dev/icons?i=mongodb,redis,firebase,supabase" alt="MongoDB, Redis, Firebase e Supabase" />
+<img src="https://skillicons.dev/icons?i=mongodb,redis,supabase" alt="MongoDB, Redis e Supabase" />
 
 </td>
 </tr>
@@ -285,10 +286,19 @@
 
 ## 🏅 Certificações & formação
 
-![Claude Certified Associate](https://img.shields.io/badge/Claude-Certified%20Associate-D97757?style=for-the-badge)
-![Claude Certified Developer](https://img.shields.io/badge/Claude-Certified%20Developer-D97757?style=for-the-badge)
+<div align="center">
 
-> Badges visuais de identificação. Os links de validação das credenciais podem ser adicionados quando estiverem disponíveis.
+<a href="https://www.credly.com/badges/aab84e60-6041-4a9f-98d5-0ae9d4408405/public_url" title="Verificar Claude Certified Developer no Credly">
+  <img src="./assets/claude-certified-developer-foundations.webp" alt="Claude Certified Developer — Credly" width="160" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/10713c1b-5ca7-4cdc-88de-8767cc7de1c2/public_url" title="Verificar Claude Certified Associate no Credly">
+  <img src="./assets/claude-certified-associate-foundations.webp" alt="Claude Certified Associate — Credly" width="160" />
+</a>
+
+</div>
+
+*Certificações Claude — clique nos badges para consultar as credenciais no Credly.*
 - **Pós-graduação em Inteligência Artificial** — em andamento
 - **Pós-graduação em IA Aplicada a Negócios** — em andamento
 - **Análise e Desenvolvimento de Sistemas** — graduação
