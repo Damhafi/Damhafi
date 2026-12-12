@@ -18,19 +18,17 @@
 
 ## 👨‍💻 Sobre mim
 
-👨‍💻 Sou desenvolvedor de software com **mais de 5 anos de experiência** em aplicações web e sistemas corporativos. Minha trajetória até aqui me proporcionou conhecimentos em **Front-end, Back-end, Low-Code, Inteligência Artificial, Automação e DevOps**. Participei de projetos em diferentes segmentos do mercado, incluindo **saúde, comercialização, tributação, gestão de serviços e plataformas digitais**, além de projetos de grande porte, como os da **Petrobras**.
+Sou desenvolvedor de software com **mais de 5 anos de experiência** em aplicações web e sistemas corporativos, com conhecimentos em **Front-end, Back-end, Low-Code, Inteligência Artificial, Automação e DevOps**.
 
-🛠️ Desenvolvo **aplicações web, sistemas de gestão, APIs, integrações e automações**, utilizando tecnologias como **React, Next.js, TypeScript, Node.js, tRPC, Python, Redis, OutSystems e n8n**. Também utilizo **ferramentas e modelos de Inteligência Artificial para automação de tarefas**.
+Minha trajetória inclui projetos nos segmentos de saúde, comercialização, tributação, gestão de serviços e plataformas digitais, incluindo projetos corporativos de grande porte, como os da **Petrobras**.
 
-🚀 Gosto de **explorar novas tecnologias, integrar diferentes ferramentas e transformar ideias em projetos funcionais**.
+Desenvolvo aplicações web, sistemas de gestão, APIs e integrações, utilizando tecnologias como **React, Next.js, TypeScript, Node.js, tRPC, Redis, OutSystems e n8n**. Também utilizo ferramentas e modelos de Inteligência Artificial para automação de tarefas.
 
-🔌 Recentemente, comecei a explorar **hardware e IoT com ESP32**. Adquiri minha primeira placa e já realizei algumas interações com o módulo.
+Gosto de explorar novas tecnologias, integrar ferramentas e transformar ideias em projetos funcionais. Recentemente, comecei a experimentar hardware e IoT com **ESP32**.
 
-- 💼 **Cargo atual:** Desenvolvedor de Software Pleno na [Certsys](https://www.certsys.com.br/).
-- 💻 **Experiência:** mais de 5 anos em desenvolvimento de software — React, Next.js, TypeScript, Node.js, OutSystems, Inteligência Artificial, Automação e DevOps.
-- 📚 **Atualmente estudando:** automações com n8n, agentes de IA e IoT com ESP32.
-- ⚙️ **Tecnologias favoritas:** TypeScript, React, Next.js, Node.js, tRPC, Express, Python, Redis, Selenium, n8n e OutSystems.
-- 🎓 **Formação continuada:** pós-graduações em Inteligência Artificial e IA Aplicada a Negócios (em andamento).
+- 💼 **Atuação atual:** Desenvolvedor de Software Pleno na [Certsys](https://www.certsys.com.br/).
+- 📚 **Estudando:** agentes de IA, automações com n8n e IoT com ESP32.
+- ⚙️ **Tecnologias favoritas:** TypeScript, React, Next.js, Node.js, tRPC, Express, Redis, Python, Selenium, n8n e OutSystems.
 - 📫 **Contato:** [yusufmilladev@gmail.com](mailto:yusufmilladev@gmail.com)
 
 ---
@@ -151,26 +149,25 @@
 
 **Models & APIs**
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-202020?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-202020?style=flat-square&logo=ollama&logoColor=white)
 
 </td><td width="50%" valign="top">
 
 **Agents & AI Architecture**
 
-![LangGraph](https://img.shields.io/badge/LangGraph-202020?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-202020?style=flat-square&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-7554D9?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-5965DA?style=flat-square)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
 
 </td></tr>
 </table>
 
 ### Hardware & IoT
 
-![ESP32](https://img.shields.io/badge/ESP32-Em%20explora%C3%A7%C3%A3o-4B83C3?style=flat-square)
+![ESP32](https://img.shields.io/badge/ESP32-Em%20explora%C3%A7%C3%A3o-4B83C3?style=flat-square&logo=espressif&logoColor=white)
 ![IoT](https://img.shields.io/badge/IoT-Primeiros%20experimentos-6A9EC9?style=flat-square)
 
 ### Automation & Integrations
@@ -181,7 +178,7 @@
 **Workflow Automation**
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
 ![Webhooks](https://img.shields.io/badge/Webhooks-3874D9?style=flat-square)
 
 </td><td width="50%" valign="top">
@@ -263,10 +260,9 @@
 
 **Dev Tools**
 
-<img src="https://skillicons.dev/icons?i=vscode,github,postman,figma" alt="VS Code, GitHub, Postman e Figma" />
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma" alt="VS Code, Postman e Figma" />
 
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
